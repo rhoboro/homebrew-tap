@@ -1,8 +1,8 @@
 class Omvm < Formula
   desc "Small VM manager for local development"
   homepage "https://github.com/rhoboro/omvm"
-  url "https://github.com/rhoboro/omvm/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "df16d5535bae42438fec88d58be3e542f0e132185e33acbc591447ce2a7f825d"
+  url "https://github.com/rhoboro/omvm/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "eb77378b85990d42a6a7fdf90cd97e908ce9d5b7d47583f286916b0ece50d946"
   license "MIT"
 
   depends_on "rust" => :build
