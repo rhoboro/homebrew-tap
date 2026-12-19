@@ -5,6 +5,12 @@ class Omvm < Formula
   sha256 "d91877c609e27d38b7d8cda3c30b8eaa1d119d442a1d793ecb00432e47847878"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/rhoboro/homebrew-tap/releases/download/omvm-0.5.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "56ec998093ae5d5720a5907487bfd317f83be5c0d7a20a9f3cc106b8f55337a8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6d57dc2d06c5c286599f1bba818117f19fb88a4acc18b8b1acb50a145ac83e28"
+  end
+
   depends_on "rust" => :build
   depends_on arch: :arm64
   depends_on "e2fsprogs"
