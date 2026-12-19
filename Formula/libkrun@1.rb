@@ -6,6 +6,12 @@ class LibkrunAT1 < Formula
   license "Apache-2.0"
   compatibility_version 1
 
+  bottle do
+    root_url "https://github.com/rhoboro/homebrew-tap/releases/download/libkrun@1-1.19.8"
+    sha256 cellar: :any, arm64_tahoe:   "6d29b569478fe91c90ae610ae9aec4480bdccde736805faec258bce089ae4b4e"
+    sha256 cellar: :any, arm64_sequoia: "a08ec154d8aee5232ec1fa9af739292ed37755adef756d6f11d71eee4bb27c6e"
+  end
+
   keg_only :versioned_formula
 
   depends_on "rust" => :build
